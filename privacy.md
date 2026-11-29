@@ -61,9 +61,12 @@ The extension makes exactly these kinds of remote calls; nothing else leaves you
   via Resend. The response is identical whether or not the email is registered (defeats
   enumeration); 60-second per-email rate limit.
 - **Uninstall survey URL** — Chrome itself (`setUninstallURL`) opens a Tally form on uninstall;
-  a Chrome platform feature, not a Clipper-initiated call; unauthenticated and optional. The URL
-  carries one query parameter, the extension version (e.g. `?version=0.10.1`), so a response can
-  be matched to its build. Tally receives the version when the tab opens; answers only on submit.
+  a Chrome platform feature, not a Clipper-initiated call; unauthenticated and optional. From
+  version 0.15.0 the URL carries coarse values only: `version`; `browser` and `os` (family + major
+  version, e.g. `chrome 131`, `mac`); `days`, `clips`, `fails` as ranges (e.g. `7-29`, `20-99`,
+  `2-4`); `last_error` as a code from a fixed list (e.g. `SW_SAVE`, never the message); `plan`
+  (`free` / `pro` / `expired`). Never a page address, site name, title or page content. Tally
+  receives these when the tab opens; your answers only on submit.
 - **Report this problem link** — when a clip fails, the popup's error toast offers a "Report this
   problem" button. Nothing is sent unless you click it. It opens Clipper's Tally feedback form in a
   new tab with three URL values: the extension version; the error code, or the error message with
