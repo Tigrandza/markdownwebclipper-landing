@@ -37,7 +37,7 @@
   "url": "https://markdownwebclipper.com/changelog",
   "inLanguage": "en",
   "datePublished": "2026-06-11",
-  "dateModified": "2026-11-14"
+  "dateModified": "2026-11-30"
 }
 </script>
 <script type="application/ld+json">
@@ -80,6 +80,16 @@
 
   <div class="wrap">
     <article class="prose">
+      <h2 id="0-15-0">0.15.0 — November 30, 2026</h2>
+      <ul>
+        <li>New: the popup now leads with one big “Copy as Markdown” button. Capture mode, template and frontmatter are under “More options”, which is closed by default and remembers its state. No feature was removed.</li>
+        <li>Fixed: clipping an open Gmail conversation now saves the messages (sender, recipients, date and text) instead of the whole Gmail page.</li>
+        <li>Fixed: some page titles made Chrome refuse the download, so you got an error and no file. Invisible characters in titles are now removed, and if Chrome still refuses the name, the file is saved under a plain name.</li>
+        <li>Fixed: when a clip fails, the error now says what to do (for example, reload the page, or allow access to local files), in your language.</li>
+        <li>Fixed: long Gemini chats lost their beginning. All older messages are now loaded before the clip.</li>
+        <li>Fixed: Claude chats could save messages in the wrong order; ChatGPT chats could be saved as complete while older messages were still loading.</li>
+        <li>Changed: when you uninstall, the optional feedback form now gets a few rough values (browser, OS, days installed, number of clips as a range, last error type). It never gets a page address or error text. The privacy policy lists every value.</li>
+      </ul>
       <h2 id="0-14-1">0.14.1 — November 14, 2026</h2>
       <ul>
         <li>Fixed: ChatGPT clips lost their <code>## User</code> / <code>## ChatGPT</code> turn headings after ChatGPT redesigned its pages in early November. Shared links and your own logged-in conversations clip correctly again, including code blocks with their language, tables and math.</li>

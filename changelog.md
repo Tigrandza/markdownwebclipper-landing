@@ -6,6 +6,27 @@
 User-facing changes in each release. For full source history, see
 https://github.com/Tigrandza/markdown-web-clipper
 
+## 0.15.0 — November 30, 2026
+
+- New: the popup now leads with one big "Copy as Markdown" button. Capture mode,
+  template and frontmatter are under "More options", which is closed by default
+  and remembers its state. No feature was removed.
+- Fixed: clipping an open Gmail conversation now saves the messages (sender,
+  recipients, date and text) instead of the whole Gmail page.
+- Fixed: some page titles made Chrome refuse the download, so you got an error and
+  no file. Invisible characters in titles are now removed, and if Chrome still
+  refuses the name, the file is saved under a plain name.
+- Fixed: when a clip fails, the error now says what to do (for example, reload the
+  page, or allow access to local files), in your language.
+- Fixed: long Gemini chats lost their beginning. All older messages are now loaded
+  before the clip.
+- Fixed: Claude chats could save messages in the wrong order; ChatGPT chats could be
+  saved as complete while older messages were still loading.
+- Changed: when you uninstall, the optional feedback form now gets a few rough
+  values (browser, OS, days installed, number of clips as a range, last error
+  type). It never gets a page address or error text. The privacy policy lists
+  every value.
+
 ## 0.14.1 — November 14, 2026
 
 - Fixed: ChatGPT clips lost their `## User` / `## ChatGPT` turn headings after
