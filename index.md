@@ -37,15 +37,52 @@ extraction, then Turndown + GFM for conversion — locally, on the page you're l
 Four of five destinations work with the network unplugged. Only Gist — a publishing target —
 needs to reach out.
 
-## Honest by construction
+## Privacy & security
 
-- **No analytics, no telemetry.** Page content is never uploaded — conversion happens on your
-  device. The only network calls are for page images, for a GitHub Gist if you choose that
-  destination, an hourly licence check if you buy Pro, and a Restore Purchase lookup by your
-  email if you use that. Verify it in the source.
-- **MIT-licensed free edition.** Read it, fork it, audit what touches the page you're clipping.
-- **Trade-offs in the open.** Reference vs. inline images, what each destination can and can't
-  do offline — documented, not hidden behind a Pro wall.
+Your pages stay on your device. No account, no cloud, no analytics.
+
+- **Conversion runs locally.** Clipper reads a page only when you clip it (toolbar button,
+  shortcut, or right-click menu) and turns it into Markdown inside your browser. Page content
+  is never uploaded to us. No usage pixel, no error beacon, no "anonymous" stats.
+- **No access to all your sites.** At install it asks for no "all websites" access. It works
+  on the one tab you clip, at the moment you clip it. Wider access is optional and asked for
+  only when you turn on a feature that needs it.
+- **Open-source core (MIT).** The free edition's code is public at
+  https://github.com/Tigrandza/markdown-web-clipper. Pro-only parts (licence check, Gist,
+  multi-tab batch) are not in the public repo; what they send is listed below.
+
+### Every permission, and why
+
+| Permission | Why |
+|---|---|
+| `activeTab` | Read the tab you are clipping, only after you click or press the shortcut. |
+| `scripting` | Run the clipping script in that one tab, at that moment. |
+| `offscreen` | A hidden extension page where the HTML is converted to Markdown on your device. |
+| `storage` | Keep your settings, templates and site rules in the browser. |
+| `downloads` | Save the `.md` file to your computer. |
+| `clipboardWrite` | Copy as Markdown. |
+| `contextMenus` | The right-click "clip" menu items. |
+| `alarms` | Re-check a Pro licence once an hour. Without a licence it does nothing. |
+| Site access (optional) | Multi-tab batch (all sites), or full-chat capture on chatgpt.com / claude.ai only. Asked only when you turn it on. |
+| `clipboardRead` (optional) | The Paste button and auto-paste. Asked only when you use it. |
+
+### What leaves your device
+
+Nothing, for a normal free clip with default settings. The only exceptions, each started by
+something you choose:
+
+- **Images**: only in an image mode that saves image files; downloaded from the site that
+  already hosts them, without your cookies. The default mode keeps the links.
+- **GitHub Gist** (Pro): the Markdown goes to GitHub with your own token.
+- **Pro licence**: an hourly check sends the licence key and a random install ID. No email, no
+  page data.
+- **Restore purchase / prices**: Restore sends the email you type; the upgrade screen loads
+  current prices.
+- **Feedback forms**: "Report this problem" and the uninstall survey open a form; the URL
+  carries the version, plus the error and site name for a problem report.
+
+Full details: https://markdownwebclipper.com/privacy. Security issues:
+support@markdownwebclipper.com.
 
 ## Pro — optional, one-time
 

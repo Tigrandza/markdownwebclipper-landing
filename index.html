@@ -139,7 +139,7 @@
       "url": "https://markdownwebclipper.com/",
       "inLanguage": "en",
       "datePublished": "2026-05-09",
-      "dateModified": "2026-11-10",
+      "dateModified": "2026-11-29",
       "publisher": { "@id": "https://markdownwebclipper.com/#org" }
     }
   ]
@@ -162,6 +162,7 @@
       <a class="hide-sm" href="#destinations">Destinations</a>
       <a class="hide-sm" href="#fidelity">Fidelity</a>
       <a class="hide-sm" href="#pro">Pro</a>
+      <a class="hide-sm" href="#security">Privacy</a>
       <span class="sep hide-sm" aria-hidden="true"></span>
       <a href="https://github.com/Tigrandza/markdown-web-clipper">Source</a>
       <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/dpkinbemdemheacegfjbbkclcpbfedif?utm_source=markdownwebclipper.com&amp;utm_medium=website&amp;utm_campaign=home" style="margin-left:6px">Add to Chrome</a>
@@ -486,29 +487,71 @@ Energy: <span class="fence">$E = mc^2$</span></div>
   </div>
 </section>
 
-<!-- ============================ CREDIBILITY ============================ -->
-<section class="band">
+<!-- ============================ PRIVACY & SECURITY ============================ -->
+<!-- Every claim below is checked against the extension code (wxt.config.ts
+     permissions, src/lib/billing/dodo.ts, src/lib/images/fetcher.ts,
+     src/lib/destinations/gist.ts, src/lib/observe/fromLoad.ts). If a permission
+     or a network call changes, update this section, index.md, and PRIVACY.md. -->
+<section class="band" id="security">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow">Honest by construction</p>
-      <h2 class="display" style="margin-top:14px">Open where it <span class="rust">counts.</span></h2>
+      <p class="eyebrow">Privacy &amp; security</p>
+      <h2 class="display" style="margin-top:14px">Your pages stay on <span class="rust">your device.</span></h2>
+      <p class="lede">No account, no cloud, no analytics. Here is exactly what Clipper can touch, why, and the only times anything leaves your computer.</p>
     </div>
     <div class="cred-grid">
       <div class="cred-card">
         <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 7v5c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V7z"/></svg></span>
-        <h3>No analytics, no telemetry</h3>
-        <p>Page content is never uploaded — conversion happens on your device. The only network calls are for page images, for a GitHub Gist if you choose that destination, an hourly licence check if you buy Pro, and a Restore Purchase lookup by your email if you use that. There's no usage pixel, no error beacon, no "anonymous" stats. Verify it in the source.</p>
+        <h3>Conversion runs locally</h3>
+        <p>Clipper reads a page only when you clip it: toolbar button, shortcut, or right-click menu. The page is turned into Markdown inside your browser. Page content is never uploaded to us. Settings, templates and history stay in your browser&rsquo;s own storage. There is no usage pixel, no error beacon, no &ldquo;anonymous&rdquo; stats.</p>
+      </div>
+      <div class="cred-card">
+        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+        <h3>No access to all your sites</h3>
+        <p>At install, Clipper asks for no &ldquo;read and change all your data on all websites&rdquo; access. It works on the one tab you clip, at the moment you clip it. Wider access is optional, off by default, asked for only when you turn on a feature that needs it, and you can take it back in Settings or <code>chrome://extensions</code>.</p>
       </div>
       <div class="cred-card">
         <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></span>
-        <h3>MIT-licensed free edition</h3>
-        <p>The free edition is open source under MIT. Under the hood: Defuddle extraction + Turndown/GFM conversion — the same open-source engines, audited in our source. Read it, fork it, see exactly what touches the page you're clipping.</p>
+        <h3>Open-source core (MIT)</h3>
+        <p>The free edition&rsquo;s code is public: page reading, Defuddle extraction, Turndown conversion, and every save destination except Gist. Read it, build it, check what touches the page. Pro-only parts (licence check, Gist, multi-tab batch) are not in the public repo; what they send is listed below.</p>
         <a class="repo" href="https://github.com/Tigrandza/markdown-web-clipper"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1A11 11 0 0 0 8.5 22c.5.1.7-.2.7-.5v-2c-3 .6-3.7-1.3-3.7-1.3-.5-1.3-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.4-.3-5-1.2-5-5.3 0-1.2.4-2.1 1.1-2.9-.1-.3-.5-1.4.1-2.8 0 0 .9-.3 3 1.1a10.4 10.4 0 0 1 5.5 0c2.1-1.4 3-1.1 3-1.1.6 1.4.2 2.5.1 2.8.7.8 1.1 1.7 1.1 2.9 0 4.1-2.6 5-5 5.3.4.3.8 1 .8 2.1v3c0 .3.2.6.7.5A11 11 0 0 0 12 1"/></svg> Tigrandza/markdown-web-clipper</a>
       </div>
+    </div>
+
+    <div class="sec-grid">
       <div class="cred-card">
-        <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
-        <h3>Trade-offs in the open</h3>
-        <p>We document the sharp edges — reference vs. inline images, what each destination can and can't do offline — instead of hiding them behind a "Pro" wall.</p>
+        <h3>Every permission, and why</h3>
+        <table class="perm-table">
+          <tbody>
+            <tr><th scope="row"><code>activeTab</code></th><td>Read the tab you are clipping, only after you click or press the shortcut.</td></tr>
+            <tr><th scope="row"><code>scripting</code></th><td>Run the clipping script in that one tab, at that moment.</td></tr>
+            <tr><th scope="row"><code>offscreen</code></th><td>A hidden extension page where the HTML is converted to Markdown on your device.</td></tr>
+            <tr><th scope="row"><code>storage</code></th><td>Keep your settings, templates and site rules in the browser.</td></tr>
+            <tr><th scope="row"><code>downloads</code></th><td>Save the <code>.md</code> file to your computer.</td></tr>
+            <tr><th scope="row"><code>clipboardWrite</code></th><td>Copy as Markdown.</td></tr>
+            <tr><th scope="row"><code>contextMenus</code></th><td>The right-click &ldquo;clip&rdquo; menu items.</td></tr>
+            <tr><th scope="row"><code>alarms</code></th><td>Re-check a Pro licence once an hour. Without a licence it does nothing.</td></tr>
+          </tbody>
+        </table>
+        <p class="perm-note">Optional, asked only when you turn the feature on:</p>
+        <table class="perm-table">
+          <tbody>
+            <tr><th scope="row">Site access</th><td>Multi-tab batch (all sites), or full-chat capture on <code>chatgpt.com</code> / <code>claude.ai</code> only. Full-chat capture keeps the chat on your device as you scroll; it sends nothing.</td></tr>
+            <tr><th scope="row"><code>clipboardRead</code></th><td>The Paste button and auto-paste.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cred-card">
+        <h3>What leaves your device</h3>
+        <p>Nothing, for a normal free clip with default settings. These are the only exceptions, and each one starts with something you choose:</p>
+        <ul class="leave-list">
+          <li><b>Images</b>: only if you pick an image mode that saves image files. Clipper downloads them from the site that already hosts them, without your cookies. The default mode just keeps the links.</li>
+          <li><b>GitHub Gist</b> (Pro): the Markdown goes to GitHub with your own token, only when you pick that destination.</li>
+          <li><b>Pro licence</b>: if you bought Pro, an hourly check sends the licence key and a random install ID to our server. No email, no page data.</li>
+          <li><b>Restore purchase / prices</b>: Restore sends the email you type. Opening the upgrade screen loads current prices.</li>
+          <li><b>Feedback forms</b>: &ldquo;Report this problem&rdquo; and the uninstall survey open a form in a tab. The URL carries the version, plus the error and site name for a problem report. Nothing else.</li>
+        </ul>
+        <p style="margin-top:14px">Full details: <a class="inline" href="/privacy">privacy policy</a>. Found a security issue? Email <a class="inline" href="mailto:support@markdownwebclipper.com">support@markdownwebclipper.com</a>.</p>
       </div>
     </div>
 

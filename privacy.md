@@ -55,7 +55,11 @@ The extension makes exactly these kinds of remote calls; nothing else leaves you
   `https://api.markdownwebclipper.com/api/license/check` (a developer-controlled Cloudflare
   Worker). Body contains only the license key + a per-install UUID — no email, no telemetry.
   The Worker stores a hashed-email → license-key mapping in Workers KV; raw emails are never
-  logged.
+  logged. Runs only when a license key (or a just-started checkout) is
+  stored; a free install makes no license call.
+- **Pro prices** — opening Settings → Pro or the upgrade dialog loads current plans and prices
+  with a plain `GET` to `https://api.markdownwebclipper.com/api/plans` (cached one hour). No
+  license key, email, install ID or page data in the request.
 - **License restore (magic link)** — Settings → Pro → Restore Purchase POSTs your email to
   `https://api.markdownwebclipper.com/api/restore`; a one-time, 10-minute magic link is sent
   via Resend. The response is identical whether or not the email is registered (defeats
