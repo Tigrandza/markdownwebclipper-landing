@@ -6,6 +6,14 @@
 User-facing changes in each release. For full source history, see
 https://github.com/Tigrandza/markdown-web-clipper
 
+## 0.16.0 — December 1, 2026
+
+- New: the extension is now available in 52 languages, up from 16. It now covers
+  every language the Chrome Web Store supports, including Arabic, Hindi, Persian,
+  Hebrew, Ukrainian, Greek, Thai, Swedish and Czech. It follows your browser's
+  language. The 36 new translations were made with AI help and may have small
+  mistakes; corrections are welcome at support@markdownwebclipper.com.
+
 ## 0.15.0 — November 30, 2026
 
 - New: the popup now leads with one big "Copy as Markdown" button. Capture mode,
