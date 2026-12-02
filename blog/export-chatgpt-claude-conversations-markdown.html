@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Save ChatGPT and Claude conversations as Markdown (2026)</title>
-<meta name="description" content="Save a ChatGPT, Claude or Gemini chat as one Markdown file — every turn, code, tables and LaTeX intact. Plus a measured test of five Chrome exporters." />
+<title>Export ChatGPT and Claude conversations to Markdown (2026)</title>
+<meta name="description" content="Export a ChatGPT, Claude or Gemini conversation as one Markdown file, with every turn, code, table and formula intact. Plus how to save a chat as PDF." />
 <link rel="canonical" href="https://markdownwebclipper.com/blog/export-chatgpt-claude-conversations-markdown" />
 <link rel="icon" href="/favicon.ico" sizes="any" />
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -42,7 +42,7 @@
   "description": "Save a ChatGPT, Claude or Gemini conversation as one Markdown file — every turn, speaker labels, code languages, tables and LaTeX intact — plus a measured comparison of five Chrome exporters.",
   "image": "https://markdownwebclipper.com/og-hero.png",
   "datePublished": "2026-08-24",
-  "dateModified": "2026-08-24",
+  "dateModified": "2026-12-03",
   "author": {
     "@type": "Organization",
     "name": "Markdown Web Clipper",
@@ -111,6 +111,14 @@
     },
     {
       "@type": "Question",
+      "name": "How do I export a Claude chat to PDF?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Open the chat, press Cmd/Ctrl + P and pick Save as PDF. If the PDF is missing part of a long chat, clip it to Markdown first and export the PDF from your notes app (in Obsidian: Export to PDF), or use PageCarry, a PDF extension by the same author that captures the whole chat."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "How do I check a tool is really capturing everything?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -147,7 +155,7 @@
       <h1 class="display" style="margin-top:12px">How to save and export ChatGPT and Claude conversations <span class="rust">as Markdown.</span></h1>
       <p class="lede" style="margin-top:14px; max-width:60ch">The built-in options give you JSON in an email, a PDF, or a link on someone else's server. Here's how to get one Markdown file with every turn, every code language, every table and every formula intact — and a measured comparison of five Chrome exporters, including the results that don't flatter me.</p>
       <div class="article-meta">
-        <span>Published 2026-08-24</span>
+        <span>Published 2026-08-24 · Updated 2026-12-03</span>
         <span class="dot">·</span>
         <span>~8 min read</span>
         <span class="dot">·</span>
@@ -163,7 +171,7 @@
       <a href="#save-chatgpt">How to save a ChatGPT conversation</a>
       <a href="#export-fidelity">Exporting without losing code, tables or math</a>
       <a href="#windowing">When the page won't stay put</a>
-      <a href="#print">Print to PDF, and when Markdown wins</a>
+      <a href="#print">Export a ChatGPT or Claude chat to PDF</a>
       <a href="#measured">What I measured — including where I don't win</a>
       <a href="#failures">What the failures look like</a>
       <a href="#reuse">Save it once, then actually use it</a>
@@ -228,8 +236,15 @@ $$</code></pre>
       <p>The general lesson, if you're picking a tool: <strong>on ChatGPT, count the turns in your first export.</strong> If the number is small and round, you're looking at a window, not a conversation.</p>
       <p>Claude and Gemini don't window this way. A tool can fail on ChatGPT and be perfectly fine on the other two — and in my results, two of them are exactly that.</p>
 
-      <h2 id="print">How to print a ChatGPT conversation (and when Markdown is better)</h2>
-      <p>Print-to-PDF still has real uses: a signature, an attachment, a record that must not be edited. <kbd>Cmd/Ctrl + P</kbd> from the conversation page gets you there.</p>
+      <h2 id="print">How to export a ChatGPT or Claude chat to PDF (and when Markdown is better)</h2>
+      <p>Print-to-PDF still has real uses: a signature, an attachment, a record that must not be edited. The simplest route works in any browser, with no extension: the print dialog.</p>
+      <ol>
+        <li>Open the conversation and scroll through it once, so every turn has loaded.</li>
+        <li>Press <kbd>Cmd/Ctrl + P</kbd>.</li>
+        <li>Set <strong>Destination</strong> to <strong>Save as PDF</strong> and click <strong>Save</strong>.</li>
+      </ol>
+      <p>Check the page count before you trust the file. Chat apps scroll the conversation inside their own panel, and a print can come out shorter than the chat. If it does, there is a second route: clip the conversation to Markdown first, then turn that file into a PDF. In Obsidian that is the <strong>Export to PDF</strong> command. This clipper itself writes Markdown, not PDF.</p>
+      <p>Or use a tool built for PDF. I also build <a href="https://chromewebstore.google.com/detail/eodlejcooinjoafaochfjlfakajaoddl?utm_source=markdownwebclipper.com&amp;utm_medium=website&amp;utm_campaign=blog-ai-chat-export-pdf">PageCarry</a>, a Chrome extension that saves the whole page as a PDF, including long ChatGPT and Claude chats. Same bias as above: it's mine.</p>
       <p>Markdown is the better default for everything else:</p>
       <table class="compare-table">
         <caption class="sr-only">Print to PDF compared with a Markdown clip, across seven properties.</caption>
@@ -340,6 +355,8 @@ $$</code></pre>
       Yes, where the page exposes the language. One honest caveat: chatgpt.com doesn't expose a machine-readable language hint for every block, so a block that's untagged on the page stays untagged in the file. Some tools guess a language there — I'd rather leave it blank than invent one.</p>
       <p><strong>How do I check a tool is really capturing everything?</strong><br />
       Count the turns on the page, then count the <code>##</code> headings in the file. If a tool doesn't mark turns, that's your answer already.</p>
+      <p><strong>How do I export a Claude chat to PDF?</strong><br />
+      Open the chat, press <kbd>Cmd/Ctrl + P</kbd> and pick <strong>Save as PDF</strong>. If the PDF is missing part of a long chat, clip it to Markdown first and export the PDF from your notes app (in Obsidian: <strong>Export to PDF</strong>), or use <a href="https://chromewebstore.google.com/detail/eodlejcooinjoafaochfjlfakajaoddl?utm_source=markdownwebclipper.com&amp;utm_medium=website&amp;utm_campaign=blog-ai-chat-export-pdf">PageCarry</a>, my PDF extension, which captures the whole chat. <a href="#print">Steps above</a>.</p>
       <p><strong>Is it free?</strong><br />
       The core is free forever and MIT-licensed. There's an optional one-time Pro purchase for power features; nothing in this article needs it.</p>
 

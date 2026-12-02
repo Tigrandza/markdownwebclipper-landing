@@ -44,8 +44,13 @@
   Cache-Control: public, max-age=604800
 
 # Raw Markdown twin endpoints (per-page .md source for agents).
+# noindex: Bing was listing the twins and /compare-raw/*.md as search results,
+# competing with the HTML pages. Agents and llms.txt readers still fetch them;
+# noindex only keeps them out of search results. Covers /compare-raw/*.md too,
+# so it is NOT repeated under /compare-raw/* (_headers appends, it would duplicate).
 /*.md
   Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
 
 # /compare raw clipper outputs — explicit charset so a browser never guesses Latin-1.
 /compare-raw/*
