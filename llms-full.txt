@@ -883,7 +883,7 @@ _Last updated 2026-08-23._
 
 <!-- Raw Markdown twin of /blog/logseq-web-clipper. Kept in sync manually. -->
 
-# Logseq web clipper: how to clip web pages into your Logseq graph
+# Logseq web clipper: clip web pages into Logseq as Markdown (free)
 
 Published 2026-11-10 · ~7 min read · How-to
 

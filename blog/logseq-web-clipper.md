@@ -1,6 +1,6 @@
 <!-- Raw Markdown twin of /blog/logseq-web-clipper. Kept in sync manually. -->
 
-# Logseq web clipper: how to clip web pages into your Logseq graph
+# Logseq web clipper: clip web pages into Logseq as Markdown (free)
 
 Published 2026-11-10 · ~7 min read · How-to
 
@@ -221,4 +221,4 @@ read-later setup without Pocket](https://markdownwebclipper.com/blog/pocket-alte
 
 ---
 
-Last updated 2026-11-10. Spotted a factual error? support@markdownwebclipper.com.
+Last updated 2026-12-05. Spotted a factual error? support@markdownwebclipper.com.

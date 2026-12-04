@@ -31,6 +31,13 @@ Three structural shifts reorganized the market:
 Three audiences, at least three right answers. The honest comparison is "for whom," not
 "which is best."
 
+**Re-checked December 2026.** The picture above still holds. The official Obsidian Web
+Clipper keeps shipping often: it is at version 1.8.6, with a steady run of Defuddle updates
+that fix tables, footnotes, task lists and image galleries, and version 1.8.0 added a mobile
+layout for Android browsers. LLMFeeder is still actively developed on GitHub. If you came
+here looking for a MarkDownload replacement, the focused answer is in
+[MarkDownload was removed from the Chrome Web Store: what to use instead](https://markdownwebclipper.com/blog/markdownload-alternative).
+
 ## How I tested
 
 Each clipper ran against five reference pages: a Wikipedia infobox heavy on
@@ -162,7 +169,7 @@ yours.
 
 **Related reading:** if you landed here because Pocket shut down, see [Life after Pocket: the local-first read-later setup I actually use](https://markdownwebclipper.com/blog/pocket-alternative-markdown-obsidian) — the same clipper, framed as a read-later replacement.
 
-_Last updated 2026-11-17._
+_Last updated 2026-12-05._
 
 _**Correction, 2026-08-22:** an earlier version of this post said the official Obsidian Web
 Clipper extracts with Mozilla Readability. That was wrong. It uses Defuddle — the same
